@@ -1,0 +1,35 @@
+# --- 1. Python Compilation & Cache ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- 2. Virtual Environments ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- 3. System Files ---
+.DS_Store
+Thumbs.db
+
+# --- 4. IDE Settings ---
+.vscode/
+.idea/
+
+# --- 5. Jupyter Notebook Checkpoints ---
+.ipynb_checkpoints/
+
+# --- 6. Hugging Face Cache ---
+.cache/
+
+# Project Specific
+
+# Ignore files
+checkpoints/
+data/
+models/
+
+# Note: We are NOT ignoring 'data/' and 'checkpoints/lstm_best.pt'
+# per your requirement to upload them

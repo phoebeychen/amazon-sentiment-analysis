@@ -1,0 +1,21 @@
+# --- Deep Learning Core ---
+torch
+numpy
+pandas
+scikit-learn
+
+# --- NLP & Transformers ---
+transformers
+evaluate
+accelerate
+nltk
+tqdm
+protobuf
+
+# --- Visualization ---
+matplotlib
+seaborn
+
+# --- Demo/Notebook Support ---
+jupyter
+ipykernel

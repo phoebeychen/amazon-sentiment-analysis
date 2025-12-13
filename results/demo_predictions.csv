@@ -1,0 +1,6 @@
+Review,LSTM_Prediction,LSTM_Confidence,Transformer_Prediction,Transformer_Confidence
+This product is absolutely amazing! I love it!,POSITIVE,0.9832,POSITIVE,0.9996
+Terrible quality. It broke after one use. Do not buy.,NEGATIVE,0.0107,NEGATIVE,0.0013
+"It's okay, not the best but it gets the job done for the price.",POSITIVE,0.6343,POSITIVE,0.9910
+"I was skeptical at first, but it turned out to be a great purchase.",POSITIVE,0.7388,POSITIVE,0.9984
+The shipping was fast but the item was damaged upon arrival.,NEGATIVE,0.1775,NEGATIVE,0.1018
