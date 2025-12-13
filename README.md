@@ -12,28 +12,6 @@ Key features include:
 * **Model Comparison:** Side-by-side evaluation of LSTM and Transformer performance.
 * **Interpretability:** Visualization of Attention Heatmaps to understand which words influence the Transformer's predictions.
 
-## Pre-trained Model Link
-To run the demo without retraining the models, please download the pre-trained model artifacts (both LSTM and Transformer) from the link below:
-
-**https://drive.google.com/drive/folders/1aq08vMzVbhGcxJe1DG1ndvmdZvXLknqc?usp=drive_link**
-
-**Setup Instructions:**
-1.  Download the ZIP file from the link above.
-2.  Extract the contents into the `models/` directory in the root of this repository.
-3.  Ensure your directory structure looks like this:
-    ```text
-    models/
-    ├── final_lstm_model/
-    │   ├── model.pt
-    │   ├── config.json
-    │   └── vocab.json
-    └── final_transformer_model/
-        ├── config.json
-        ├── pytorch_model.bin (or model.safetensors)
-        ├── vocab.txt
-        └── ...
-    ```
-
 ## Setup Instructions
 
 ### 1. Prerequisites
@@ -46,7 +24,7 @@ Clone the repository and install the required dependencies:
 ```bash
 # Clone the repository
 git clone <your-repo-url>
-cd amazon_sentiment
+cd amazon-sentiment-analysis
 
 # Create a virtual environment (Recommended)
 python -m venv .venv
@@ -122,4 +100,39 @@ Upon completion of `src/main.py`, a comparison table will be generated in **resu
 |------------|---------|----------|
 | LSTM       | 0.9388  | 0.7851   |
 | Transformer| 0.9816  | 0.9129   |
+
+
+## Pre-trained Model Link
+To run the demo without retraining the models, please download the pre-trained model artifacts (both LSTM and Transformer) from the link below:
+
+**https://drive.google.com/drive/folders/1aq08vMzVbhGcxJe1DG1ndvmdZvXLknqc?usp=drive_link**
+
+**Setup Instructions:**
+1.  Download the ZIP file from the link above.
+2.  Extract the contents into the `models/` directory in the root of this repository.
+3.  Ensure your directory structure looks like this:
+    ```text
+    models/
+    ├── final_lstm_model/
+    │   ├── model.pt
+    │   ├── config.json
+    │   └── vocab.json
+    └── final_transformer_model/
+        ├── config.json
+        ├── pytorch_model.bin (or model.safetensors)
+        ├── vocab.txt
+        └── ...
+    ```
+
+## Acknowledgments
+This project references the following resources:
+
+- Data Preprocessing Strategy: Adapted from the Kaggle notebook by kfrawee.
+  Source: [Sentimental Analysis on Kaggle](https://www.kaggle.com/code/kfrawee/sentimental-analysis)
+
+- LSTM Model Architecture: Inspired by the Amazon Sentiment analysis project by iamirmasoud.
+  Source: [Amazon Sentiment GitHub Repository](https://github.com/iamirmasoud/amazon_sentiment/tree/main)
+
+- Transformer Model: Utilizes DistilBERT from Hugging Face Transformers.
+  Dataset: [Consumer Reviews of Amazon Products provided by Datafiniti.](https://www.kaggle.com/datasets/datafiniti/consumer-reviews-of-amazon-products)
 
